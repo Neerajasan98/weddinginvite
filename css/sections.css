@@ -132,6 +132,11 @@ footer .j-love i {
   font-size: 1.4rem;
   animation: bob 2s infinite;
   z-index: 1;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  line-height: 1;
+  padding: 8px 12px;
 }
 
 .note .ml {

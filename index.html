@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&family=Noto+Serif+Malayalam:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=23" />
+  <link rel="stylesheet" href="css/styles.css?v=25" />
 </head>
 <body class="locked">
 
@@ -96,7 +96,7 @@
 </div>
 
 <main id="main" tabindex="-1">
-  <section class="hero">
+  <section class="hero" id="invite">
     <svg class="bloom tl" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" filter="url(#wc)" /></svg>
     <svg class="bloom br" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" filter="url(#wc)" /></svg>
     <div class="wrap">
@@ -111,10 +111,10 @@
       <p class="hero-date reveal"><i></i><span id="hero-date"></span><i></i></p>
       <p class="hero-place reveal" id="hero-place"></p>
     </div>
-    <div class="scroll-hint" aria-hidden="true">⌄</div>
+    <button class="scroll-hint" id="scroll-hint" type="button" aria-label="Continue to the invitation">⌄</button>
   </section>
 
-  <section>
+  <section id="invite-note">
     <div class="wrap note reveal">
       <svg class="sprig" viewBox="0 0 240 40" aria-hidden="true"><use href="#sprig" filter="url(#wc)" /></svg>
       <p class="lead" id="message"></p>
@@ -122,7 +122,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="day">
     <div class="wrap">
       <p class="kicker reveal">Save the date</p>
       <h2 class="reveal">The Wedding Day</h2>
@@ -134,7 +134,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="countdown-section">
     <div class="wrap">
       <p class="kicker reveal" id="countdown-kicker">Counting the days</p>
       <h2 class="reveal" id="countdown-heading">Until We Tie the Knot</h2>
@@ -142,7 +142,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="venue">
     <div class="wrap">
       <p class="kicker reveal">Find your way</p>
       <h2 class="reveal">The Venue</h2>
@@ -204,6 +204,13 @@
   </section>
 </main>
 
+<nav class="invite-nav" id="invite-nav" hidden aria-label="Invitation sections">
+  <a href="#invite">Invite</a>
+  <a href="#day">Day</a>
+  <a href="#venue">Venue</a>
+  <a href="#rsvp-section">RSVP</a>
+</nav>
+
 <footer>
   <svg class="bloom sm-l" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" filter="url(#wc)" /></svg>
   <svg class="bloom sm-r" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" filter="url(#wc)" /></svg>
@@ -215,6 +222,6 @@
 <button class="music" id="music" aria-label="Play music" hidden>♪</button>
 <audio id="audio" loop></audio>
 
-<script type="module" src="js/main.js?v=23"></script>
+<script type="module" src="js/main.js?v=26"></script>
 </body>
 </html>
