@@ -1,0 +1,121 @@
+.travel {
+  margin-top: 36px;
+}
+
+.travel-invite {
+  position: relative;
+  padding: 34px 28px 30px;
+  text-align: left;
+}
+
+.travel-invite::before,
+.travel-invite::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.travel-invite::before {
+  border: 1px solid rgba(196, 163, 106, 0.55);
+}
+
+.travel-invite::after {
+  inset: 7px;
+  border: 1px solid rgba(201, 114, 127, 0.22);
+}
+
+.travel h3 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-style: italic;
+  font-size: clamp(1.55rem, 4.5vw, 1.9rem);
+  text-align: center;
+  color: var(--ink);
+}
+
+.travel-rule {
+  width: 88px;
+  height: 1px;
+  margin: 16px auto 24px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.travel-list {
+  list-style: none;
+  display: grid;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.travel-list li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 16px;
+  position: relative;
+  padding-bottom: 22px;
+}
+
+.travel-list li:last-child {
+  padding-bottom: 0;
+}
+
+.travel-list li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 16px;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, var(--gold), rgba(196, 163, 106, 0.15));
+}
+
+.travel-dot {
+  width: 11px;
+  height: 11px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 1.5px solid var(--gold);
+  box-shadow: 0 0 0 4px rgba(251, 234, 230, 0.9);
+  z-index: 1;
+}
+
+.travel-list small {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+.travel-icon {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.travel-list p {
+  margin-top: 4px;
+  font-family: var(--display);
+  font-size: 1.2rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+@media (max-width: 520px) {
+  .travel-invite {
+    padding: 28px 16px 24px;
+  }
+
+  .travel-list p {
+    font-size: 1.08rem;
+  }
+}

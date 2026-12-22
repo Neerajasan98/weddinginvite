@@ -1,0 +1,132 @@
+main {
+  position: relative;
+}
+
+section {
+  position: relative;
+  padding: 80px 22px;
+  text-align: center;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 400;
+}
+
+h2 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-style: italic;
+  font-size: clamp(2.3rem, 7vw, 3.15rem);
+  color: var(--ink);
+  margin: 8px 0 26px;
+}
+
+.sprig {
+  width: 120px;
+  margin: 0 auto 18px;
+  display: block;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--body);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: 1px solid var(--rose);
+  color: #fff;
+  background: var(--rose);
+  transition: background 0.25s, transform 0.25s;
+}
+
+.btn:hover {
+  background: var(--rose-deep);
+  transform: translateY(-2px);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--rose-deep);
+}
+
+.btn.ghost:hover {
+  background: var(--rose);
+  color: #fff;
+}
+
+.bloom {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bloom.tl {
+  top: -30px;
+  left: -50px;
+  width: min(300px, 62vw);
+}
+
+.bloom.br {
+  bottom: -40px;
+  right: -50px;
+  width: min(300px, 62vw);
+  transform: rotate(180deg);
+}
+
+.bloom.sm-l {
+  top: 20px;
+  left: -40px;
+  width: 160px;
+  opacity: 0.8;
+}
+
+.bloom.sm-r {
+  bottom: 10px;
+  right: -40px;
+  width: 160px;
+  opacity: 0.8;
+  transform: scaleX(-1);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+.note {
+  background: rgba(255, 250, 248, 0.85);
+  border-radius: 22px;
+  padding: 44px 30px;
+  box-shadow: var(--shadow);
+  border: 1px solid #f3d9d4;
+}
+
+.lead {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.25rem, 4.2vw, 1.55rem);
+  line-height: 1.6;
+  color: var(--ink);
+}

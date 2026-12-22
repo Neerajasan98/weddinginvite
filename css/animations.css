@@ -1,0 +1,58 @@
+@keyframes beat {
+  50% {
+    transform: translate(-50%, -50%) scale(1.07);
+  }
+}
+
+@keyframes bob {
+  50% {
+    transform: translate(-50%, 8px);
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translate(var(--drift), 110vh) rotate(540deg);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+.petal {
+  position: fixed;
+  top: -24px;
+  z-index: 40;
+  pointer-events: none;
+  width: 12px;
+  height: 16px;
+  border-radius: 80% 0 80% 0;
+  background: linear-gradient(135deg, #f8c9cf, #e79aa5);
+  opacity: 0.85;
+  animation: fall linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .seal,
+  .scroll-hint {
+    animation: none;
+  }
+
+  .petal {
+    display: none;
+  }
+}

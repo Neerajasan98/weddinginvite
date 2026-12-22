@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 112" fill="none" aria-hidden="true">
+  <ellipse cx="40" cy="106" rx="22" ry="4.2" fill="#b0894a" opacity=".28"/>
+  <path d="M22 98c0-3 8-6 18-6s18 3 18 6-8 6-18 6-18-3-18-6Z" fill="#c4a36a"/>
+  <path d="M26 96c2-2 8-3.4 14-3.4S52 94 54 96" stroke="#f3e0b0" stroke-width="1.2" opacity=".8"/>
+  <path d="M35 58h10v38H35z" fill="#d4b57a"/>
+  <path d="M37 58h6v38h-6z" fill="#f0d79a" opacity=".55"/>
+  <ellipse cx="40" cy="72" rx="9" ry="3.2" fill="#c4a36a"/>
+  <ellipse cx="40" cy="84" rx="8" ry="2.8" fill="#c4a36a"/>
+  <path d="M18 54c0-11 9.5-20 22-20s22 9 22 20c0 4.4-3.2 7-8 7H26c-4.8 0-8-2.6-8-7Z" fill="#c9a45a"/>
+  <path d="M22 52c2.4-8 9.2-13.5 18-13.5S55.6 44 58 52" stroke="#f6e3b0" stroke-width="1.6"/>
+  <path d="M24 54c1-6 7.4-10 16-10s15 4 16 10" fill="#b8893f"/>
+  <ellipse cx="40" cy="52" rx="14" ry="4.2" fill="#8d6230"/>
+  <path d="M40 22c5.2 8.4 5.4 14.6 0 20.4C34.6 36.6 34.8 30.4 40 22Z" fill="#f0b429"/>
+  <path d="M40 28c2.6 4.4 2.6 7.8 0 11.2-2.6-3.4-2.6-6.8 0-11.2Z" fill="#fff4c8"/>
+  <path d="M28 40c2.2 4.2 2.2 7.2 0 10.2-2.2-3-2.2-6 0-10.2Z" fill="#f0b429"/>
+  <path d="M28 43.2c1.1 2.2 1.1 3.8 0 5.4-1.1-1.6-1.1-3.2 0-5.4Z" fill="#fff4c8"/>
+  <path d="M52 40c2.2 4.2 2.2 7.2 0 10.2-2.2-3-2.2-6 0-10.2Z" fill="#f0b429"/>
+  <path d="M52 43.2c1.1 2.2 1.1 3.8 0 5.4-1.1-1.6-1.1-3.2 0-5.4Z" fill="#fff4c8"/>
+</svg>

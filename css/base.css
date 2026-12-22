@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--body);
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1.7;
+  background: linear-gradient(180deg, var(--blush) 0%, var(--white) 30%, var(--peach) 65%, var(--blush) 100%);
+  overflow-x: hidden;
+}
+
+body.locked {
+  overflow: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+svg.defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.ml {
+  font-family: var(--malayalam);
+}
+
+main:focus {
+  outline: none;
+}
