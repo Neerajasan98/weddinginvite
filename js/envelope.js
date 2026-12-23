@@ -16,7 +16,7 @@ export function bindEnvelope({ onOpen }) {
       document.body.classList.remove("locked");
       dropPetals(22);
       $("main").focus({ preventScroll: true });
-    }, 2700);
+    }, 2900);
     onOpen?.();
   };
 

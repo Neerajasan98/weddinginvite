@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=28" />
+  <link rel="stylesheet" href="css/styles.css?v=46" />
 </head>
 <body class="locked">
 
@@ -94,13 +94,36 @@
 </svg>
 
 <div id="cover" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+  <div class="envelope-stage">
   <div class="envelope">
     <div class="env-back"></div>
-    <div class="letter"><p id="letter-text"></p></div>
+    <div class="letter">
+      <svg class="letter-bloom tl" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" /></svg>
+      <svg class="letter-bloom br" viewBox="0 0 260 230" aria-hidden="true"><use href="#cluster" /></svg>
+      <img class="letter-lamp" src="assets/svg/nilavilakku.svg?v=9" alt="" />
+      <span class="letter-om" id="letter-om" aria-hidden="true"></span>
+      <p class="letter-kicker">We're getting married</p>
+      <div class="letter-names names" id="letter-text"></div>
+      <p class="letter-date" id="letter-date"></p>
+      <p class="letter-place" id="letter-place"></p>
+    </div>
     <div class="env-front"></div>
     <div class="env-flap"></div>
-    <button class="seal" id="open-btn" aria-label="Open the invitation"></button>
-    <div class="tap">Tap the seal to open</div>
+    <button class="seal" id="open-btn" aria-label="Open the invitation">
+      <svg class="seal-heart" viewBox="0 0 64 58" aria-hidden="true">
+        <defs>
+          <radialGradient id="seal-fill" cx="35%" cy="30%" r="70%">
+            <stop offset="0%" stop-color="#d98a96" />
+            <stop offset="55%" stop-color="#c9727f" />
+            <stop offset="100%" stop-color="#a5525f" />
+          </radialGradient>
+        </defs>
+        <path fill="url(#seal-fill)" d="M32 53.2C32 53.2 6.5 37.4 6.5 20.2 6.5 11.2 13.4 5.4 21.2 5.4c4.6 0 8.2 2.3 10.8 6.1 2.6-3.8 6.2-6.1 10.8-6.1 7.8 0 14.7 5.8 14.7 14.8 0 17.2-25.5 33-25.5 33z" />
+      </svg>
+      <span class="seal-label" id="seal-label"></span>
+    </button>
+  </div>
+  <div class="tap">Tap the heart to open</div>
   </div>
 </div>
 
@@ -211,6 +234,6 @@
 <button class="music" id="music" aria-label="Play music" hidden>♪</button>
 <audio id="audio" loop></audio>
 
-<script type="module" src="js/main.js?v=28"></script>
+<script type="module" src="js/main.js?v=33"></script>
 </body>
 </html>

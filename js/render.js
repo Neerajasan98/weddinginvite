@@ -37,8 +37,9 @@ export function renderInvitation(wedding) {
   const title = coupleTitle(wedding);
   document.title = `${title} · Wedding Invitation`;
 
-  setText("open-btn", wedding.initials);
-  setText("letter-text", title);
+  setText("seal-label", wedding.initials);
+  setText("letter-om", wedding.invocation.mantra);
+  $("letter-text").innerHTML = namesMarkup(wedding.bride, wedding.groom);
 
   $("invocation-om").textContent = wedding.invocation.mantra;
   $("invocation-en").textContent = wedding.invocation.english;
@@ -55,6 +56,8 @@ export function renderInvitation(wedding) {
   });
   setText("hero-date", `${weekday} · ${longDate}`);
   setText("hero-place", `${wedding.venueName}, Kozhikode`);
+  setText("letter-date", `${weekday} · ${longDate}`);
+  setText("letter-place", `${wedding.venueName} · Kozhikode`);
   setText("message", wedding.message);
   setText("day-note", wedding.dayNote);
   $("day-note").hidden = !wedding.dayNote;
