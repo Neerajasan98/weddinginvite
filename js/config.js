@@ -7,6 +7,7 @@
 export const WEDDING = {
   bride: "Neeraja",
   groom: "Akshay",
+  groomFamilyName: "Akshay Prakash",
   initials: "N&A",
 
   invocation: {

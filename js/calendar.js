@@ -42,9 +42,8 @@ function downloadIcs({ title, start, end, location, details, filename }) {
 
 export function bindCalendar(wedding) {
   const title = `Wedding of ${coupleTitle(wedding)}`;
-  const sadya = wedding.sadya?.timeText ? ` Sadya: ${wedding.sadya.timeText}.` : "";
   const dayNote = wedding.dayNote ? ` ${wedding.dayNote}` : "";
-  const details = `${wedding.ceremonyLabel}: ${wedding.timeText}.${sadya}${dayNote}`;
+  const details = `${wedding.ceremonyLabel}: ${wedding.timeText}.${dayNote}`;
   const google = document.getElementById("calendar");
   const apple = document.getElementById("calendar-ics");
 

@@ -64,12 +64,11 @@ export function renderInvitation(wedding) {
 
   const families = [
     familyCard(wedding.bride, wedding.brideFamily),
-    familyCard(wedding.groom, wedding.groomFamily),
+    familyCard(wedding.groomFamilyName || wedding.groom, wedding.groomFamily),
   ].join("");
   $("families").hidden = !families;
   $("families").innerHTML = families;
 
-  const sadya = wedding.sadya || {};
   $("details").innerHTML = `
     <div class="day-invite reveal in">
       <div class="day-date">
@@ -80,7 +79,6 @@ export function renderInvitation(wedding) {
       <div class="day-rule" aria-hidden="true"></div>
       <ol class="day-timeline">
         ${timelineItem(wedding.ceremonyLabel, wedding.timeText, "India time")}
-        ${timelineItem("Sadya", sadya.timeText, sadya.note)}
         ${timelineItem("Venue", wedding.venueName, wedding.venueAddress)}
       </ol>
     </div>
