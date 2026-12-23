@@ -7,17 +7,26 @@
   <meta name="description" content="Neeraja &amp; Akshay are getting married on 21 February 2027." />
   <meta name="theme-color" content="#fbeae6" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://neerajasan98.github.io/weddinginvite/" />
+  <meta property="og:site_name" content="Neeraja &amp; Akshay Wedding" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://neeraja-weds-akshay.neerajas010.workers.dev/" />
   <meta property="og:title" content="Neeraja &amp; Akshay are getting married" />
   <meta property="og:description" content="Sunday, 21 February 2027 · Himaya Convention Centre, Kozhikode" />
-  <meta property="og:image" content="https://neerajasan98.github.io/weddinginvite/assets/images/og-cover.png?v=2" />
+  <meta property="og:image" content="https://neeraja-weds-akshay.neerajas010.workers.dev/assets/images/og-cover.png?v=3" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wedding invitation for Neeraja and Akshay" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://neerajasan98.github.io/weddinginvite/assets/images/og-cover.png?v=2" />
+  <meta name="twitter:title" content="Neeraja &amp; Akshay are getting married" />
+  <meta name="twitter:description" content="Sunday, 21 February 2027 · Himaya Convention Centre, Kozhikode" />
+  <meta name="twitter:image" content="https://neeraja-weds-akshay.neerajas010.workers.dev/assets/images/og-cover.png?v=3" />
+  <meta name="twitter:image:alt" content="Wedding invitation for Neeraja and Akshay" />
   <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&family=Noto+Serif+Malayalam:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=25" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=28" />
 </head>
 <body class="locked">
 
@@ -103,7 +112,6 @@
       <img class="lamp reveal" src="assets/svg/nilavilakku.svg?v=9" alt="" />
       <div class="invocation reveal">
         <span class="om" id="invocation-om" aria-hidden="true"></span>
-        <span class="ml" id="invocation-ml" lang="ml"></span>
         <span class="en" id="invocation-en"></span>
       </div>
       <p class="kicker reveal">We're getting married</p>
@@ -126,6 +134,7 @@
     <div class="wrap">
       <p class="kicker reveal">Save the date</p>
       <h2 class="reveal">The Wedding Day</h2>
+      <p class="day-note reveal" id="day-note"></p>
       <div class="details" id="details"></div>
       <div class="actions reveal">
         <a class="btn" id="calendar" target="_blank" rel="noopener">Add to Google Calendar</a>
@@ -177,25 +186,6 @@
     </div>
   </section>
 
-  <section id="rsvp-section">
-    <div class="wrap note reveal">
-      <p class="kicker">Will you join us?</p>
-      <h2>RSVP</h2>
-      <form class="rsvp" id="rsvp">
-        <label>Your name <input name="name" required autocomplete="name" /></label>
-        <label>Attending
-          <select name="attending">
-            <option>Joyfully accepts</option>
-            <option>Regretfully declines</option>
-          </select>
-        </label>
-        <label>Number of guests <input name="guests" type="number" min="1" max="20" value="1" /></label>
-        <label>A note for the couple <textarea name="note" rows="3"></textarea></label>
-        <button class="btn" type="submit">Send on WhatsApp</button>
-      </form>
-    </div>
-  </section>
-
   <section style="padding-top:0">
     <div class="actions reveal">
       <a class="btn" id="share-whatsapp" target="_blank" rel="noopener">Share on WhatsApp</a>
@@ -208,7 +198,6 @@
   <a href="#invite">Invite</a>
   <a href="#day">Day</a>
   <a href="#venue">Venue</a>
-  <a href="#rsvp-section">RSVP</a>
 </nav>
 
 <footer>
@@ -222,6 +211,6 @@
 <button class="music" id="music" aria-label="Play music" hidden>♪</button>
 <audio id="audio" loop></audio>
 
-<script type="module" src="js/main.js?v=26"></script>
+<script type="module" src="js/main.js?v=28"></script>
 </body>
 </html>

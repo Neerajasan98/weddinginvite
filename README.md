@@ -1,21 +1,21 @@
 # Neeraja & Akshay · Wedding Invitation
 
-A mobile-first wedding invitation for a Kerala Hindu wedding. Guests open an envelope, then see the muhoortham, sadya, venue, travel notes, countdown, and WhatsApp RSVP.
+A mobile-first wedding invitation for a Kerala Hindu wedding. Guests open an envelope, then see the muhoortham, sadya, venue, travel notes, and countdown.
 
 **Wedding:** Sunday, 21 February 2027  
 **Muhoortham:** 12:20 PM – 1:00 PM IST  
 **Sadya:** 1:00 PM, after the thaali  
-**Venue:** Himaya Convention Centre, Kozhikode Bypass, Nochad, Kerala 673614
+**Venue:** Himaya Convention Centre, Kozhikode Bypass, Nochad, Kerala 673614  
+**Before the wedding:** There is no function before the wedding day.
 
 ## Edit details
 
-Open `js/config.js`. That is the only file you need to change for names, families, time, venue, WhatsApp, and music.
+Open `js/config.js`. That is the only file you need to change for names, families, time, venue, and music.
 
 Already filled in:
 
 - Bride’s parents: Indira P & Santhosh Kumar NK
 - Groom’s parents: Sugandhi P & Sunil Prakash A
-- WhatsApp RSVP: `918606061513`
 
 Still optional:
 
@@ -28,7 +28,7 @@ Still optional:
 index.html          Page structure
 css/                Styles
 js/config.js        Wedding details
-js/                 Envelope, countdown, RSVP, share, map
+js/                 Envelope, countdown, share, map
 assets/svg/         Favicon and nilavilakku
 assets/images/      WhatsApp preview image
 assets/audio/       Optional music
@@ -46,7 +46,11 @@ Then open [http://localhost:8080](http://localhost:8080).
 
 ## Hosting
 
-The site files are already on GitHub:
+The live invite is:
+
+[https://neeraja-weds-akshay.neerajas010.workers.dev](https://neeraja-weds-akshay.neerajas010.workers.dev)
+
+The site files are also on GitHub:
 
 [https://github.com/Neerajasan98/weddinginvite](https://github.com/Neerajasan98/weddinginvite)
 

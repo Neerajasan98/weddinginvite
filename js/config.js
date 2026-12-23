@@ -11,7 +11,6 @@ export const WEDDING = {
 
   invocation: {
     mantra: "ॐ",
-    malayalam: "ശ്രീ ഗണേശായ നമഃ",
     english: "With the blessings of the Almighty",
   },
 
@@ -25,6 +24,7 @@ export const WEDDING = {
   end: "2027-02-21T13:00:00+05:30",
   timeText: "12:20 PM – 1:00 PM",
   ceremonyLabel: "Muhoortham · Thaali",
+  dayNote: "There is no function before the wedding day.",
 
   sadya: {
     timeText: "1:00 PM",
@@ -52,9 +52,6 @@ export const WEDDING = {
     venueAddress: "",
     mapQuery: "",
   },
-
-  // Digits only, with country code. Example: "919876543210". Empty hides RSVP.
-  whatsappNumber: "918606061513",
 
   // Example: "assets/audio/music.mp3". Empty hides the music button.
   musicFile: "",

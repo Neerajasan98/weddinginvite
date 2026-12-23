@@ -41,7 +41,6 @@ export function renderInvitation(wedding) {
   setText("letter-text", title);
 
   $("invocation-om").textContent = wedding.invocation.mantra;
-  $("invocation-ml").textContent = wedding.invocation.malayalam;
   $("invocation-en").textContent = wedding.invocation.english;
 
   $("hero-names").innerHTML = namesMarkup(wedding.bride, wedding.groom);
@@ -57,6 +56,8 @@ export function renderInvitation(wedding) {
   setText("hero-date", `${weekday} · ${longDate}`);
   setText("hero-place", `${wedding.venueName}, Kozhikode`);
   setText("message", wedding.message);
+  setText("day-note", wedding.dayNote);
+  $("day-note").hidden = !wedding.dayNote;
 
   const families = [
     familyCard(wedding.bride, wedding.brideFamily),
@@ -124,6 +125,11 @@ export function renderInvitation(wedding) {
   document.querySelector('meta[name="description"]').setAttribute("content", description);
   document.querySelector('meta[property="og:title"]').setAttribute("content", `${title} are getting married`);
   document.querySelector('meta[property="og:description"]').setAttribute(
+    "content",
+    `${weekday}, ${longDate} · ${wedding.venueName}, Kozhikode`
+  );
+  document.querySelector('meta[name="twitter:title"]').setAttribute("content", `${title} are getting married`);
+  document.querySelector('meta[name="twitter:description"]').setAttribute(
     "content",
     `${weekday}, ${longDate} · ${wedding.venueName}, Kozhikode`
   );
